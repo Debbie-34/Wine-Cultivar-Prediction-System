@@ -1,0 +1,17 @@
+Name: [Your Full Name Here]
+
+Matric Number: [Your Matric Number Here]
+
+Machine Learning Algorithm Used: Random Forest Classifier
+
+Model Persistence Method Used: Joblib
+
+Live URL of Hosted Application: 
+[Paste your deployed application URL here]
+Example: https://your-app-name.streamlit.app
+         https://your-app-name.onrender.com
+         https://yourusername.pythonanywhere.com
+
+GitHub Repository Link:
+[Paste your GitHub repository URL here]
+Example: https://github.com/yourusername/WineCultivar_Project
